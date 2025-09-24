@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Favourite Products</title>
+        <link rel="stylesheet" href="css/all.min.css">
+        <link rel="stylesheet" href="css/bootstrap.min.css">
+        <link rel="stylesheet" href="css/toastr.min.css">
+        <link rel="stylesheet" href="css/style.min.css">
+        <link rel="shortcut icon" href="assets/hym-high-resolution-logo-transparent.png" type="image/x-icon">
+    </head>
+    <body>
+        <header>
+            <div class="navbar container-fluid bg-dark py-3 px-5 flex-column gap-3 flex-md-row">
+                <div class="brand-container fs-5 d-flex gap-3 flex-column flex-md-row">
+                    <a href="index.html"><img src="assets/hym-high-resolution-logo-transparent.png" class="brand me-4"
+                            alt="brand"></a>
+                    <a href="index.html">Home</a>
+                    <a href="favProducts.html" id="favProducts-link" class="selected">Favourite Products</a>
+                </div>
+                <div class="right-nav d-flex justify-content-end gap-4 align-items-center">
+                    <i class="fa-solid fa-cart-shopping text-white fs-4" id="cartIcon"></i>
+                    <div id="user-profile-icon">
+                        <img src="https://cdn.pixabay.com/photo/2023/02/18/11/00/icon-7797704_1280.png"
+                            class="profile-image" alt="profile-image">
+                    </div>
+                </div>
+            </div>
+        </header>
+        
+        <main>
+            <section class="search-section mb-5">
+                <div class="container">
+                    <div class="row g-3 g-md-4 d-flex flex-row align-items-center">
+                        <div class="col-4">
+                            <div class="col-content">
+                                <select name="searchMethod" id="searchMethod"
+                                    class="w-100 bg-transparent border-1 border-dark form-select">
+                                    <option value="SbN">Search by Name</option>
+                                    <option value="SbC">Search by
+                                        Category</option>
+                                </select>
+                            </div>
+                        </div>
+                        <div class="col-8">
+                            <div class="col-content d-flex align-items-center justify-content-between gap-3">
+                                <input type="search" class="w-100 input-group-text border-dark bg-transparent search-input" placeholder="Search..." />
+                                <i class="fa-solid fa-magnifying-glass earch-btn fs-4 searchBtn btn-dark"></i>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="products-section">
+                <div class="container">
+                    <div class="row g-3 g-md-4" id="productsContainer">
+
+                    </div>
+                </div>
+            </section>
+
+            <section id="sidebar-cart">
+                <div class="container py-3" id="sidebar-car-container">
+                </div>        
+            </section>
+
+            <section id="profile-container" class="gap-3">
+                <div class="userImageContainer">
+                    <img src="https://cdn.pixabay.com/photo/2023/02/18/11/00/icon-7797704_1280.png" class="profile-image"
+                        alt="">
+                </div>
+                <p class="username fs-5 text-white" id="username"></p>
+                <div id="regestirationBtns" class="d-flex gap-4">
+                    <button class="btn btn-outline-success" data-bs-toggle="modal" data-bs-target="#login-modal"
+                        id="header-login-btn">
+                        Login
+                    </button>
+                    <button class="btn btn-outline-primary" data-bs-toggle="modal" data-bs-target="#registeration-modal"
+                        id="header-registeration-btn">
+                        Register
+                    </button>
+                    <button class="btn btn-outline-danger" id="header-logout-btn">
+                        Logout
+                    </button>
+                </div>
+            </section>
+
+
+
+        </main>
+        <script src="js/bootstrap.min.js"></script>
+        <script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js" integrity="sha512-v2CJ7UaYy4JwqLDIrZUI/4hqeoQieOmAZNXBeQyjo21dadnwR+8ZaIJVT8EE2iyI61OV8e6M8PP2/4hpQINQ/g==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+        <script src="js/toastr.min.js"></script>
+        <script src="js/utils.min.js"></script>
+        <script src="js/favProducts.js"></script>
+    </body>
+</html>
